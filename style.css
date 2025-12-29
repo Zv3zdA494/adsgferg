@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    height: 100vh;
+    background: rgb(44, 14, 100);
+}
+
+.fade {
+    height: 90%;
+    width: 90%;
+    background: url('https://99px.ru/sstorage/53/2023/12/mid_354572_139169.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 150%;
+    color: rgba(177, 52, 100, 0);
+    font-size: 18px;
+    padding: 18px;
+    transition: 1s;
+    margin: 0 auto;
+}
+
+.fade:hover {
+    color: rgb(177, 52, 100);
+    background-size: 120% 180%;
+    filter: grayscale(50%);
+}
+
